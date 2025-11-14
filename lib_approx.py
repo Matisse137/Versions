@@ -119,13 +119,3 @@ class Newton:
         else:
             x_tab.append(float(temp - self.log_f(temp) / self.log_f_prime(temp)))
             return self.newton_final_calc(epsilon, x_tab, n + 1)
-
-
-graphic_print(initial_values(1, 6, 0.5))
-graphic_print(initial_values(1, 6, 0.05))
-obj = Dichotomy(1, 6)
-obj.exo2_1()
-obj.exo2_2()
-obj.exo2_3()
-newton = Newton(1)
-newton.newton_final_calc(10**-6)
