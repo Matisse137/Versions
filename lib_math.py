@@ -93,3 +93,124 @@ def bar_chart_semester(avg_list, semester):
     ax.legend(title = 'Etat d\'une UE') # Legende pour les couleurs
     
     plt.show()
+    
+# Dictionaires de test
+coef_map_ue1 = {
+    "R101" : 10,
+    "R102" : 10,
+    "R103" : 7,
+    "R104" : 7,
+    "R106" : 5,
+    "R108" : 6,
+    "R110" : 5,
+    "R111" : 4,
+    "R112" : 2,
+    "R113" : 5,
+    "R114" : 5,
+    "SAE11" : 20,
+    "SAE12" : 20,
+    "SAE16" : 20
+}
+
+rate_map_ue1 = {
+    "R101" : 9,
+    "R102" : 10,
+    "R103" : 11,
+    "R104" : 12,
+    "R106" : 13,
+    "R108" : 14,
+    "R110" : 15,
+    "R111" : 16,
+    "R112" : 17,
+    "R113" : 18,
+    "R114" : 19,
+    "SAE11" : 11,
+    "SAE12" : 11,
+    "SAE16" : 11
+}
+
+coef_map_ue2 = {
+    "R101" : 4,
+    "R103" : 2,
+    "R104" : 8,
+    "R105" : 6,
+    "R110" : 5,
+    "R111" : 5,
+    "R112" : 2,
+    "R113" : 9,
+    "R114" : 9,
+    "R115" : 3,
+    "SAE13" : 29,
+    "SAE16" : 7
+}
+
+rate_map_ue2 = {
+    "R101" : 9,
+    "R103" : 9,
+    "R104" : 9,
+    "R105" : 9,
+    "R110" : 9,
+    "R111" : 9,
+    "R112" : 9,
+    "R113" : 9,
+    "R114" : 9,
+    "R115" : 9,
+    "SAE13" : 9,
+    "SAE16" : 9
+}
+
+coef_map_ue3 = {
+    "R101" : 4,
+    "R103" : 2,
+    "R106" : 5,
+    "R107" : 15,
+    "R108" : 6,
+    "R109" : 4,
+    "R110" : 5,
+    "R111" : 5,
+    "R112" : 2,
+    "R115" : 3,
+    "SAE14" : 20,
+    "SAE15" : 20,
+    "SAE16" : 7
+}
+
+rate_map_ue3 = {
+    "R101" : 5,
+    "R103" : 2,
+    "R106" : 5,
+    "R107" : 1,
+    "R108" : 6,
+    "R109" : 4,
+    "R110" : 5,
+    "R111" : 5,
+    "R112" : 2,
+    "R115" : 3,
+    "SAE14" : 2,
+    "SAE15" : 11,
+    "SAE16" : 7
+}
+
+#test de avg
+
+avg1 = average(coef_map_ue1, rate_map_ue1)
+avg2 = average(coef_map_ue2, rate_map_ue2)
+avg3 = average(coef_map_ue3, rate_map_ue3)
+
+print(f"resultat UE1 : {avg1}")
+print(f"resultat UE2 : {avg2}")
+print(f"resultat UE3 : {avg3}")
+
+#test de avg_to_list
+
+avg_list = avg_to_list(avg1, avg2, avg3)
+
+print(f"resultat des list : {avg_list}")
+
+#test de columns_color
+
+print(f"resultats des couleurs : {columns_color(avg_list)}")
+
+#test de bar_chart_semester
+
+print(f"resultats de l'affichage graphique : {bar_chart_semester(avg_list, 1)}")
