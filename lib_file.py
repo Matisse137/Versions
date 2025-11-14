@@ -94,6 +94,3 @@ coef_map_ue3 = {
 }
 
 coef_list = [coef_map_ue1, coef_map_ue2, coef_map_ue3]
-
-obj = GraphicAverage(coef_list)
-obj.launch_gui()
